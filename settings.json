@@ -107,6 +107,12 @@
   "extend_comment_on_newline": false,
   "ensure_final_newline_on_save": false,
 
+  // -- Markdown preview
+  "markdown_preview": {
+    "limit_content_width": true,
+    "max_width": 1200,
+  },
+
   // -- Editor Content per language
   "languages": {
     "Rust": {
@@ -231,12 +237,15 @@
 
   // UI Font
   // ui_font_family // let the default be
-  "ui_font_size": 24,
+  "ui_font_size": 18,
 
   // Buffer font
   // "MesloLGS Nerd Font" "JetBrainsMono Nerd Font" "JetBrainsMonoNL Nerd Font"
+  "buffer_font_features": {
+    "calt": false // Disable ligatures
+  },
   "buffer_font_family": "MesloLGS Nerd Font",
-  "buffer_font_size": 24,
+  "buffer_font_size": 18,
 
   "terminal": {
     "minimum_contrast": 18.0,
