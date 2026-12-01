@@ -98,8 +98,9 @@
     "JSONC": ["code-snippets"],
   },
   "file_scan_inclusions": [
-    //
+    // (otherwise, ignored as in gitignore)
     ".notes/*",
+    ".workbench/*",
   ],
   // -- Editor Content
   "tab_size": 2,
@@ -118,6 +119,8 @@
     "Rust": {
       "extend_comment_on_newline": false,
        "document_folding_ranges": "on",
+       // stop the LSP doing formatting thing (nicer for chaining)
+       "use_on_type_format": false
     },
     "Lua": {
       "show_edit_predictions": true,
