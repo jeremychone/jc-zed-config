@@ -100,7 +100,8 @@
   "file_scan_inclusions": [
     // (otherwise, ignored as in gitignore)
     ".notes/*",
-    ".workbench/*",
+    ".workbench/**/*",
+    ".aipack/.prompt/pro@coder/coder-prompt.md"
   ],
   // -- Editor Content
   "tab_size": 2,
