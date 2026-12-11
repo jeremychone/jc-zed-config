@@ -29,7 +29,7 @@
     "dock": "left",
     "auto_fold_dirs": false,
     "hide_root": false,
-     "default_width": 250
+    "default_width": 250
   },
   "show_completion_documentation": false,
   "title_bar": {
@@ -100,7 +100,7 @@
   "file_scan_inclusions": [
     // (otherwise, ignored as in gitignore)
     ".notes/*",
-    ".workbench/**/*",
+    ".workbench/*",
     ".aipack/.prompt/pro@coder/coder-prompt.md"
   ],
   // -- Editor Content
